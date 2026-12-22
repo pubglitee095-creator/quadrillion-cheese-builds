@@ -1,4 +1,11 @@
-# Quadrillion Cheese — Cheddar Valley
+# Quadrillion Cheese
+
+Здесь две игры.
+
+- **Ches X** — большая версия с Королём крыс и игрой вдвоём по сети. Для Mac и Windows: [скачать Ches X 0.2](https://github.com/pubglitee095-creator/quadrillion-cheese-builds/releases/tag/ches-x-0.2). Как запустить и соединиться, написано на той же странице.
+- **Cheddar Valley** — первая игра, только для Mac. О ней всё ниже.
+
+# Cheddar Valley
 
 Сборки игры для пробы. Все версии лежат на странице [Releases](https://github.com/pubglitee095-creator/quadrillion-cheese-builds/releases).
 
